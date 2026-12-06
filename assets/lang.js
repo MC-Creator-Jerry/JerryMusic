@@ -32,7 +32,7 @@
     'player.next': { zh: '下一首', en: 'Next' },
     'player.play': { zh: '播放', en: 'Play' },
     'player.pause': { zh: '暂停', en: 'Pause' },
-    'login.btn': { zh: '用小蓝页登录', en: 'Sign in with Xiaolan' },
+    'login.btn': { zh: '登录/注册', en: 'Sign in / Sign up' },
     'login.logout': { zh: '退出登录', en: 'Sign out' },
     'login.my': { zh: '我的作品', en: 'My Works' },
     'cc.title': { zh: '创作者中心', en: 'Creator Center' },
